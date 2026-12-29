@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة helpscout للغة APL
 
 مكتبة helpscout للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `helpscout`.
